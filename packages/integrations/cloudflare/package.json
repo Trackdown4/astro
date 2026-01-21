@@ -41,7 +41,7 @@
     "@cloudflare/workers-types": "^4.20251121.0",
     "tinyglobby": "^0.2.15",
     "vite": "^6.4.1",
-    "wrangler": "4.50.0"
+    "wrangler": "4.59.1"
   },
   "peerDependencies": {
     "astro": "^5.7.0"
