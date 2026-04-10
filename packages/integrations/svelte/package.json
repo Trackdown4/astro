@@ -38,7 +38,7 @@
   "dependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.1.1",
     "svelte2tsx": "^0.7.45",
-    "vite": "^6.4.1"
+    "vite": "^6.4.2"
   },
   "devDependencies": {
     "astro": "workspace:*",

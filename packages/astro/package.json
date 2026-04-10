@@ -165,7 +165,7 @@
     "unist-util-visit": "^5.0.0",
     "unstorage": "^1.17.3",
     "vfile": "^6.0.3",
-    "vite": "^6.4.1",
+    "vite": "^6.4.2",
     "vitefu": "^1.1.1",
     "xxhash-wasm": "^1.1.0",
     "yargs-parser": "^21.1.1",
